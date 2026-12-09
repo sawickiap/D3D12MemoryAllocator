@@ -1,3 +1,7 @@
+# 3.3.2 (TBD)
+
+- Fixed performance issues when memory is fragmented with no available space (#108, ported fix from VMA issue 343).
+
 # 3.3.1 (2026-12-07)
 
 - Fixed compilation failure on MinGW on a call to `ID3D12DeviceConfiguration::GetDesc`.
